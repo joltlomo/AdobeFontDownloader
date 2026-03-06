@@ -1,13 +1,13 @@
 #!/bin/bash
 
 # Obtenir le nom d'utilisateur
-username=$(whoami)
+username=$(jolt)
 
 # Chemins
-xml_folder="/Users/$username/Library/Application Support/Adobe/CoreSync/plugins/livetype/.c"
-xml_file="$xml_folder/entitlements.xml"
-source_folder="/Users/$username/Library/Application Support/Adobe/CoreSync/plugins/livetype/.w"
-install_folder="/Users/$username/Library/Fonts"
+xml_folder="/Users/jolt/Library/Application Support/Adobe/CoreSync/plugins/livetype/.c"
+xml_file="/Users/jolt/Library/Application Support/Adobe/CoreSync/plugins/livetype/.c/entitlements.xml"
+source_folder="/Users/jolt/Library/Application Support/Adobe/CoreSync/plugins/livetype/.w"
+install_folder="/Users/jolt/Library/Fonts"
 
 # Fonction pour vérifier si une police est installée
 is_font_installed() {
